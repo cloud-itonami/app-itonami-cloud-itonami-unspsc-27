@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-unspsc-2-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiUnspsc27",
+  "ontologySha256": "655a85a8304d942792f761a291f3df585d48e81910083089ece96e35dc9eca8b",
+  "ontologyMetadataSha256": "df459fae8345fc3890d60828ea46524adbdc14525947ff87715df74a68ddf5c2",
+  "sdkTreeSha256": "04b11570b6ab25ec65d9a08e4466afbe343947fefb9329f7fbb6adda8306db42",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b40f089e4a819ca9c2820aac76823962f6cb2ea1b921c5ac862b270bfcc5a2b6"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "bac3ae925eea289b68e0dba5490d79099747c5f1bc25239c77718de6cacded39"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "a4b2161427220e6b59d33b0f73f4e199b280d6f2449dc0dc6b347bb3c8163363"
+    },
+    {
+      "path": "sdk/ontology/actions/approveRentalAgreement.ts",
+      "sha256": "24bb8507e034c7974af71a2ae02eb4ee0e0bd8c332e3d5b3fcb3ac84775492c7"
+    },
+    {
+      "path": "sdk/ontology/actions/decommissionRobot.ts",
+      "sha256": "1c6651b88d41acd0b054ef8ed14a82a190e9189f48ea7243746794b02387c5a4"
+    },
+    {
+      "path": "sdk/ontology/actions/flagAssetUnsafe.ts",
+      "sha256": "e0e07726074a44e38c9560f2a5ca7bbd1f603c7be7622df7680654470cfe0d64"
+    },
+    {
+      "path": "sdk/ontology/actions/logRobotInspection.ts",
+      "sha256": "c7b41de2946fd66fbf90a70cbf6fb9cc46abde55028198a5c37209eb6b4feb5d"
+    },
+    {
+      "path": "sdk/ontology/actions/updateGovernorPolicy.ts",
+      "sha256": "c3dac3133ed408d0fde99ceb284fe1db45d86396e6c11becc1455755ec4eae22"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "2de115626ff62b1a84fa3cb2a3307509cc19b6ae0aaed7df7077e86e0219a26d"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "388ed90d41a9bdbb5e760dccb390f26fb4357005b8c19c352820f3edaf027638"
+    },
+    {
+      "path": "sdk/ontology/objects/DiagnosticRobot.ts",
+      "sha256": "bb2914f9a1ab9e9a7496a05e0a8cbbd9d840c313dfd7561ba084b738dcbd8cff"
+    },
+    {
+      "path": "sdk/ontology/objects/FleetOperator.ts",
+      "sha256": "9c5e6eeae3093f45aa4e7f9455525f69c4d4800939c04d89210f88fede616b40"
+    },
+    {
+      "path": "sdk/ontology/objects/MaintenanceRecord.ts",
+      "sha256": "6967915afdf44175ec2a5eb8e80c0428bb4c0e98b9e0fa199ed950cfc7c7b05c"
+    },
+    {
+      "path": "sdk/ontology/objects/RentalAgreement.ts",
+      "sha256": "7c629786a33fa62e206aa28ffd6951c80572e6de35c7b99799c6b0f330c2be5f"
+    },
+    {
+      "path": "sdk/ontology/objects/SafetyGovernor.ts",
+      "sha256": "ef0bac71dc307a001a80b4ded47163f3a10d52a2099be53c5d56ef4f2bb6c65f"
+    },
+    {
+      "path": "sdk/ontology/objects/ToolAsset.ts",
+      "sha256": "f16e476ae1b4707f602b56fc449984c2f8946741ae046aaab6b781835f936f36"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
