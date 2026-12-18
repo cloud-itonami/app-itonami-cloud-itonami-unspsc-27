@@ -1,6 +1,6 @@
-export { DiagnosticRobot } from './objects/DiagnosticRobot.js';
-export { FleetOperator } from './objects/FleetOperator.js';
-export { MaintenanceRecord } from './objects/MaintenanceRecord.js';
-export { RentalAgreement } from './objects/RentalAgreement.js';
-export { SafetyGovernor } from './objects/SafetyGovernor.js';
-export { ToolAsset } from './objects/ToolAsset.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
+export { Unspsc27ConceptNode } from './objects/Unspsc27ConceptNode.js';
+export { Unspsc27CrosswalkEdge } from './objects/Unspsc27CrosswalkEdge.js';
+export { Unspsc27Receipt } from './objects/Unspsc27Receipt.js';
+export { Unspsc27SchemeEntry } from './objects/Unspsc27SchemeEntry.js';
